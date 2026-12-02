@@ -2,7 +2,7 @@
 
 A desktop and console library management system written entirely in Python.
 
-The project does not use another programming language, SQL, external packages, or a database server. It uses Python's built-in Tkinter interface and stores books, students, and loan records in `library_data.json`.
+The project does not use another programming language, SQL, external packages, or a database server. It uses Python's built-in Tkinter interface and stores books, students, and loan records in `library_data.json`
 
 ## Features
 
