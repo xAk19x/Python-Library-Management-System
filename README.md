@@ -26,7 +26,7 @@ The project does not use another programming language, SQL, external packages, o
 python library_gui.py
 ```
 
-The desktop app uses Tkinter, which is included with most standard Python installations. A `library_data.json` file is created automatically when the first record is saved.
+The desktop app uses Tkinter, which is included with most standard Python installations. A `library_data.json` file is created automatically when the first record is saved
 
 ## Run the console app
 
